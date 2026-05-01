@@ -99,6 +99,10 @@ npm run dev
 ## 👨‍💻 Author
 
 * Name: Anish Agrahari
+* Name: Aaron Chandrasekhar
+* Name: Mohd. Suhail Idrisi
+* Name: Shah Bilal
+
 * GitHub: https://github.com/anish-agrahari
 
 ---
