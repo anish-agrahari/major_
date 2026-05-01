@@ -79,6 +79,9 @@ npm run dev
 * Students can connect and interact with alumni
 
 ---
+<img width="1600" height="657" alt="image" src="https://github.com/user-attachments/assets/51f77a4d-97b3-4385-b518-1a6c9bb89d54" />
+<img width="1600" height="658" alt="image" src="https://github.com/user-attachments/assets/a6f4bd3f-4ebb-431c-851a-a673ec34d934" />
+<img width="1600" height="661" alt="image" src="https://github.com/user-attachments/assets/ea5c18ea-caa3-41f3-a963-56268b3a9bfd" />
 
 ## 🔒 Security Note
 
